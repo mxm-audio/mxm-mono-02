@@ -6,9 +6,7 @@ Parent: [`../AGENTS.md`](../AGENTS.md)
 
 The nice-plug shell for **mxm-mono-02**, a monophonic synthesizer inspired by the Roland SH-2.
 Identity, parameters and their routing, MIDI, presets, telemetry and the editor. The whole voice is
-[`crates/mxm-mono-02-dsp`](../../crates/mxm-mono-02-dsp/AGENTS.md); the plans that shaped both are
-`plans/plan-mxm-mono-02.md` (`plans/plan-mxm-mono-02.md` in the private archive) and, for the routing,
-`plans/plan-mxm-mono-02-modulation.md` (`plans/plan-mxm-mono-02-modulation.md` in the private archive).
+[`crates/mxm-mono-02-dsp`](../../crates/mxm-mono-02-dsp/AGENTS.md).
 
 Shared conventions — nice-plug's API, the init-patch contract, preset rules, `process()` realtime
 rules, the editor contract — live in the parent and are not restated here. This doc holds what is
@@ -140,7 +138,7 @@ rules, the editor contract — live in the parent and are not restated here. Thi
 - **Every card is a `mxm_ui::tree`**, exactly as wide as its computed floor; a route stack's floor is
   its widest row, so adding a route never widens it; the Bender is `tree::disclosure`, reserved
   open. Painted names may drop prefixes; host, hover and accessibility text keep the parameter's
-  name. `sections::draw` keeps its signature for `apps/mxm-layout-lab` (in the private archive).
+  name. `sections::draw` keeps its signature for the layout lab.
 - **Volume is in the app bar, not a card**; **routes are drawn beneath what they move**. The scope's
   per-sample stores are skipped while no editor exists (`Telemetry::editor_open`).
 - **Layout is measured, not judged**: `every_card_passes_the_tree_checks_in_every_state`,
@@ -160,7 +158,7 @@ rules, the editor contract — live in the parent and are not restated here. Thi
 - **Regenerating after a parameter change:** `cargo test -p mxm-mono-02 --lib write_the_factory_presets -- --ignored`;
   `every_factory_preset_covers_every_parameter` fails until it is run.
 - `editor`, `params`, `routes` and `telemetry` are `pub` (with `Section`, `SECTIONS`, `title()`) so
-  the layout bench (private archive) draws these real cards; they do not change the shipped `cdylib` or CLAP entry point.
+  the layout bench draws these real cards; they do not change the shipped `cdylib` or CLAP entry point.
 
 # Work Guidance
 

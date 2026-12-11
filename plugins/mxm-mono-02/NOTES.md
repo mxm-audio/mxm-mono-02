@@ -2,9 +2,6 @@
 
 The detail behind this folder's AGENTS.md: history, measurements, rationale and worked examples. AGENTS.md is the contract; this file is the reference it links to.
 
-*Since the split (2026-10-06):* the `plans/` cited below are the design history, in the private
-archive.
-
 ## Permanent identifiers
 
 **131 host parameters**: twenty-seven controls and 104 routing parameters, where there were
@@ -237,8 +234,8 @@ bindings; the paged view is `paging::editor::show`. The gaps are the hand layout
   and the gap under it, the drop `the_bender_toggle_sits_on_the_range_switchs_cell_line` measures.
 - **The Bender is `tree::disclosure`**, the collection's, as mxm-mono-00's and mxm-mono-01's
   Advanced: the card reserves its body open, so opening it never moves the card's width or height.
-- `sections::draw` stays for `apps/mxm-layout-lab` (in the private archive since the split), with its
-  signature: it builds the section's tree and shows it.
+- `sections::draw` stays for the layout lab, with its signature: it builds the section's tree and
+  shows it.
 - `every_card_passes_the_tree_checks_in_every_state` runs `mxm_plugin_test::tree_checks` over every
   card at Init, with the Bender open, with every route revealed at full negative depth (Bender
   closed and open), and with a note sounding — a scope with a wave in it and the modulated cutoff
@@ -302,13 +299,12 @@ controls. Init has no file.
 ## `editor`, `params`, `routes` and `telemetry` are public
 
 They are `pub`, with the `Section` enum, its `SECTIONS`, `title()` and the card grouping the flow
-reads, so `apps/mxm-layout-lab` (`apps/mxm-layout-lab/AGENTS.md` in the private archive) can draw **these real cards**
+reads, so the layout lab can draw **these real cards**
 on its bench instead of copying the section code, which would then drift.
 
 The same section data feeds this editor’s paging renderer and the layout bench. The public modules
 are an in-repository test seam; they do not change the shipped `cdylib` or CLAP entry point.
-*Since the split (2026-10-06)* the layout bench is no longer in this repository: it stays in the
-private archive.
+*Since the split (2026-10-06)* the layout bench is no longer in this repository.
 
 ## In MXM Player
 

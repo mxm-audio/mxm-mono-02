@@ -7,10 +7,7 @@ The detail behind this folder's AGENTS.md: history, measurements, rationale and 
 **The instrument is a monophonic two-oscillator synthesizer inspired by the Roland SH-2**;
 `research:instruments/sh-2.md` is the hardware it copies and
 `research:filters/machines/ba662-sh-2.md` its filter.
-This document owns the current DSP contract. Detailed design/review evidence remains in
-`plans/plan-mxm-mono-02.md` (`plans/plan-mxm-mono-02.md` in the private archive),
-`plans/plan-mxm-mono-02-modulation.md` (`plans/plan-mxm-mono-02-modulation.md` in the private archive) and
-`plans/reviews-mxm-mono-02/` (`plans/reviews-mxm-mono-02/log.md` in the private archive). The hosting plugin is
+This document owns the current DSP contract. The hosting plugin is
 [`plugins/mxm-mono-02`](../../plugins/mxm-mono-02/AGENTS.md).
 
 (*This document* is the AGENTS.md beside this file.)

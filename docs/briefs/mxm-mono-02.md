@@ -7,7 +7,7 @@ phase 0 and phase 2 were delivered in one pass, and every number below is one a 
 
 *Since the split (2026-10-06):* the design system is mxm-kit's
 [`docs/MXM_DESIGN_SYSTEM.md`](https://github.com/mxm-audio/mxm-kit/blob/main/docs/MXM_DESIGN_SYSTEM.md),
-`crates/ui` is mxm-kit's too, and the plans cited here are in the private archive.
+and `crates/ui` is mxm-kit's too.
 
 **Instrument:** a monophonic synthesizer with two free-running oscillators, a sub-oscillator locked
 to the first, one shared pulse-width-modulation section, a four-OTA cascade filter with a diode

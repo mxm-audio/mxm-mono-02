@@ -10,9 +10,8 @@ whole signal path is testable with `cargo test` and no host involved.
 
 **A monophonic two-oscillator synthesizer inspired by the Roland SH-2**
 (`research:instruments/sh-2.md`; filter `research:filters/machines/ba662-sh-2.md`). This document
-owns the current DSP contract; the design record is in the private archive
-([NOTES.md § The design record](NOTES.md#the-design-record)), and measurements, sabotage runs,
-history and the cross-crate evidence are in [NOTES.md](NOTES.md). The hosting plugin is
+owns the current DSP contract; measurements, sabotage runs, history and the cross-crate evidence
+are in [NOTES.md](NOTES.md). The hosting plugin is
 [`plugins/mxm-mono-02`](../../plugins/mxm-mono-02/AGENTS.md).
 
 # Ownership
@@ -98,7 +97,7 @@ rate.
 - All Sound Off silences every mode and latches HOLD until a note-on, `reset`, or HOLD re-entered;
   a mixer move does not resume it. A choke alone cuts without a tail; All Notes Off leaves a HOLD drone.
 - A panic resets the ladder and the coupling stage and keeps the owner and the free-running state;
-  the portamento lag and settle are **undecided** (`plans/plan-sibling-audit.md` O4, private archive)
+  the portamento lag and settle are **undecided**
   (`panic_clears_the_filter_and_the_coupling_but_retains_the_owner`).
 - **Activity follows the output** (`SILENCE_FLOOR` within `POST_TAIL_S`), except that a held key, and
   a HOLD drone an Amplitude route holds silent, never idle. `Routing::moves` asks for a depth, not a
