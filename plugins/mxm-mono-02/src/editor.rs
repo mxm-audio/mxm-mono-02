@@ -24,7 +24,7 @@ use std::collections::HashMap;
 use std::sync::Arc;
 
 use egui::Ui;
-use mxm_ui::space::SPACE_5;
+use mxm_ui::space::GUTTER;
 use mxm_ui::theme::Tokens;
 use nice_plug::context::gui::GuiContext;
 use nice_plug::prelude::*;
@@ -34,7 +34,7 @@ use crate::telemetry::Telemetry;
 
 /// The size the editor **opens** at — **derived, not chosen**: the quarter-4K budget hugged around
 /// every page, which `tests::the_opening_size_is_the_budget_hugged` holds.
-const REFERENCE: (u32, u32) = (1886, 618);
+const REFERENCE: (u32, u32) = (1682, 527);
 
 /// Opens or closes the Voice card's Bender, where its header keeps that state: egui's memory, under
 /// [`mxm_ui::shell::disclosure_id`]. The developer channel's CC 118 lands here.
@@ -249,7 +249,7 @@ pub fn panel(
         .frame(
             egui::Frame::new()
                 .fill(tokens.canvas)
-                .inner_margin(egui::Margin::same(SPACE_5 as i8)),
+                .inner_margin(egui::Margin::same(GUTTER as i8)),
         )
         .show(ui, |ui| {
             if *view == mxm_ui::paging::PARAMETERS {
@@ -829,7 +829,7 @@ mod tests {
 
     /// The height the `Synth` view needs, from the cards' natural bottoms plus the panel margin.
     fn needed_height(placed: &[egui::Rect]) -> f32 {
-        placed.iter().map(egui::Rect::bottom).fold(0.0f32, f32::max) + SPACE_5
+        placed.iter().map(egui::Rect::bottom).fold(0.0f32, f32::max) + GUTTER
     }
 
     /// The scar every editor here inherited: a height guessed before the panel existed. The

@@ -199,8 +199,7 @@ are Tone and a preferred group (keys 4 and 5). All seven open on one page, one r
 tall*), balanced as the owner chose: *Oscillator 1* holds VCO-1's range with its bender switch,
 its wave, the **Master tune** (`tune`, which moves both oscillators; its host name is *Master tune*)
 and the Pitch stack, which moves both too; *Oscillator 2* holds VCO-2's range and tune range, its
-wave, its **Tune** beside the **Pulse width** both pulses share, and the Pulse width stack. The
-split took the editor from 1583 × 945 to 1886 × 618.
+wave, its **Tune** beside the **Pulse width** both pulses share, and the Pulse width stack.
 
 **The envelope and the amplifier it drives are one card, *Envelope and amplifier*** — the owner's
 mxm-mono-01 ruling (2026-09-24), applied here in R2 (`plans/plan-editor-standard.md` A4): hugged, the
